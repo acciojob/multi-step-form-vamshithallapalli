@@ -1,1 +1,16 @@
+.step{
+    background-color: rgba(121, 221, 224, 0.47);
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 200px 600px;
+}
 
+button{
+    background-color: lightgreen;
+    border-radius: 10px;
+    padding: 5px 10px;
+    border: none;
+    margin: 0 10px;
+}
